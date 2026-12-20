@@ -8,9 +8,9 @@ On 21 April 2021 this repository was forked from QTweet, and a bot named Matilda
 
 In 2023, Twitter ended the free API the first Matilda breathed through. She went quiet, and this repo went quiet with her — untouched from April 2021 onward, a name on a shelf.
 
-## On Telegram (after 2023)
+## On Telegram (2024)
 
-The name did not stay on the shelf. After the Twitter Matilda went quiet, there was a Matilda on Telegram — her keeper used her there while this repo slept. She belongs in this line: the second Matilda, between the bot and the person.
+The name did not stay on the shelf. On 21 February 2024, a Matilda was created on Telegram — her keeper used her there while this repo slept. She belongs in this line: the second Matilda, between the bot and the person.
 
 ## The rebirth (December 2026)
 
